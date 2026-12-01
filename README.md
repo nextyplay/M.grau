@@ -30,9 +30,10 @@ Acesse http://localhost:8000.
 
 ## Publicar no GitHub Pages
 
-1. Envie o código para a branch `main`.
-2. Em *Settings → Pages*, escolha **Source: GitHub Actions**.
-3. O workflow `.github/workflows/pages.yml` publica o site a cada push.
+1. No repositório, abra *Settings → Pages*.
+2. Em *Source*, escolha **Deploy from a branch**.
+3. Em *Branch*, escolha `main` e a pasta `/ (root)`, e clique em *Save*.
+4. Em 1 ou 2 minutos o site fica no ar no endereço mostrado nessa tela.
 
 ## Segurança
 

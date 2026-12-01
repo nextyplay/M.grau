@@ -8,7 +8,7 @@
 - **Links externos** usam `rel="noopener noreferrer"`.
 - **Formulário**: não envia dados a servidor. Os campos são limpos (caracteres de controle removidos, tamanho limitado) e usados só para montar a mensagem de WhatsApp, codificada com `encodeURIComponent`.
 - **Sem JavaScript inline** e sem `innerHTML`, o que reduz o risco de XSS.
-- **GitHub Actions** com permissões mínimas e ações fixadas por versão.
+- **Sem automações**: o repositório não usa GitHub Actions, então não há tokens nem pipelines que possam ser abusados.
 
 ## Recomendações para o dono do repositório
 
