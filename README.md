@@ -3,7 +3,7 @@
 Site simples e responsivo para a **M.GRAU**: formaturas em geral, casamentos, festas de 15 anos, decoração, buffet e cerimonial. Becas, canudos, quadros, placas de vidro e fotos.
 
 - Instagram: [@m.grau_e_cia](https://www.instagram.com/m.grau_e_cia/)
-- WhatsApp: 98434-7877
+- WhatsApp: (91) 98434-7877
 
 ## Estrutura
 
@@ -18,7 +18,7 @@ SECURITY.md       política e boas práticas de segurança
 
 ## Configurar o WhatsApp
 
-Abra `js/config.js` e preencha o `ddd` (2 dígitos). Sem o DDD, os botões levam para a seção de contato.
+Abra `js/config.js` e confira `ddd` e `phone`. Os links em `index.html` também trazem o número (para funcionar sem JavaScript); se trocar o número, troque nos dois lugares.
 
 ## Testar localmente
 

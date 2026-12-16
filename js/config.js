@@ -4,7 +4,7 @@
 window.MGRAU_CONFIG = Object.freeze({
   ddd: "91",
   phone: "984347877",
-  phoneDisplay: "98434-7877",
+  phoneDisplay: "(91) 98434-7877",
   instagram: "m.grau_e_cia",
   greeting: "Olá, M.GRAU! Vim pelo site e gostaria de um orçamento."
 });
